@@ -1,0 +1,21 @@
+server:
+  port: 8090
+
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        api-key: ${DASHSCOPE_API_KEY}
+        model-name: qwen4-max
+
+aicode:
+  model:
+    embedding:
+      api-key: ${AICODE_API_KEY}
+      base-url: https://api.siliconflow.cn/v1
+      model-name: BAAI/bge-m3
+      dimensions: 1024
+      timeout-seconds: 30
+
+bigmodel:
+  api-key: ${BIGMODEL_API_KEY}

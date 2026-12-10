@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>知识问答</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">AI</div>
+      <div class="brand-text">
+        <h1>知识问答</h1>
+        <p id="sessionLabel">当前会话</p>
+      </div>
+    </div>
+    <button id="newChatBtn" class="btn btn-ghost" type="button">＋ 新建对话</button>
+  </header>
+
+  <main id="messages" class="messages" aria-live="polite" aria-label="对话记录">
+    <div id="emptyState" class="empty-state">
+      <div class="empty-icon">AI</div>
+      <h2>有什么可以帮你？</h2>
+      <p>输入你的问题，回车发送。支持多轮对话与知识库检索。</p>
+    </div>
+  </main>
+
+  <div id="errorBanner" class="error-banner" role="alert" hidden></div>
+
+  <footer class="composer">
+    <div id="status" class="status" hidden>
+      <span class="spinner" aria-hidden="true"></span>
+      模型正在回答…
+    </div>
+    <div class="composer-row">
+      <textarea id="messageInput" rows="1" placeholder="输入你的问题…" aria-label="问题内容"></textarea>
+      <button id="sendBtn" class="btn btn-primary" type="button" disabled>
+        <span class="send-text">发送</span>
+      </button>
+    </div>
+    <p class="hint">Enter 发送 · Shift + Enter 换行</p>
+  </footer>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

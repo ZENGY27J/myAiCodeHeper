@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: my-code-helper
+  profiles:
+    active: local
